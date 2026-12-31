@@ -13,6 +13,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Akmal Tower">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<script>(function(){function r(m){var t=document.getElementById('m-teks'),w=document.getElementById('muat');if(!t||!w||w.classList.contains('hilang'))return;t.textContent='Bangunan tidak dapat dimuatkan di peranti ini. Cuba buka dalam Chrome terkini.';var s=document.getElementById('m-ralat');if(!s){s=document.createElement('small');s.id='m-ralat';s.style.cssText='display:block;margin-top:8px;opacity:.55;font-size:11px;max-width:80vw';t.after(s);}s.textContent=String(m||'').slice(0,160);}addEventListener('error',function(e){r(e.message||(e.target&&e.target.src)||'ralat');},true);addEventListener('unhandledrejection',function(e){r(e.reason&&(e.reason.message||e.reason));});})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
 <link rel="stylesheet" href="style.css">
