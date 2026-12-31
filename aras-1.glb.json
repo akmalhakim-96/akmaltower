@@ -1,0 +1,336 @@
+[
+ {
+  "kind": "person",
+  "text": "Ketua Rumah Merah",
+  "rank": null,
+  "task": null,
+  "pos": [
+   2.84,
+   1.67,
+   3.18
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Ketua Rumah Biru",
+  "rank": null,
+  "task": null,
+  "pos": [
+   4.36,
+   1.67,
+   3.18
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Ketua Rumah Kuning",
+  "rank": null,
+  "task": null,
+  "pos": [
+   2.84,
+   1.67,
+   5.620000000000001
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Ketua Rumah Hijau",
+  "rank": null,
+  "task": null,
+  "pos": [
+   4.36,
+   1.67,
+   5.620000000000001
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Gani",
+  "rank": null,
+  "task": "Guru & rumah sukan",
+  "pos": [
+   7.0,
+   2.05,
+   5.9
+  ]
+ },
+ {
+  "kind": "bubble",
+  "text": "Senarai ahli rumah dah lengkap?",
+  "pos": [
+   7.0,
+   2.55,
+   5.9
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Pod Ketua Rumah",
+  "pos": [
+   3.6,
+   0.05,
+   7.75
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Paan",
+  "rank": null,
+  "task": "Pengadil",
+  "pos": [
+   13.09,
+   1.67,
+   3.28
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Faris",
+  "rank": null,
+  "task": "Perlawanan & keputusan",
+  "pos": [
+   14.61,
+   1.67,
+   3.28
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Pod Acara & Perlawanan",
+  "pos": [
+   17.3,
+   0.05,
+   3.0
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Galeri Trofi",
+  "pos": [
+   20.5,
+   0.05,
+   1.35
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Hafiz",
+  "rank": "Manager",
+  "task": "Admin Sport Tinta",
+  "pos": [
+   27.3,
+   1.67,
+   1.35
+  ]
+ },
+ {
+  "kind": "bubble",
+  "text": "Laporan harian siap untuk CEO Naquib",
+  "pos": [
+   27.3,
+   2.25,
+   1.35
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Bilik Manager Hafiz",
+  "pos": [
+   25.0,
+   0.05,
+   4.6
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Hakim",
+  "rank": null,
+  "task": "Olahragawan",
+  "pos": [
+   25.7,
+   2.05,
+   10.3
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Ubaidah",
+  "rank": null,
+  "task": "Tugas umum",
+  "pos": [
+   26.8,
+   2.05,
+   10.3
+  ]
+ },
+ {
+  "kind": "bubble",
+  "text": "Lepas latihan, jom kopi dulu!",
+  "pos": [
+   25.7,
+   2.75,
+   10.3
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Kafe Juara",
+  "pos": [
+   27.0,
+   0.05,
+   13.3
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Ruang Rehat",
+  "pos": [
+   26.6,
+   0.05,
+   19.15
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Pentas Taklimat",
+  "pos": [
+   2.6,
+   0.5,
+   18.4
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Arena Rumput",
+  "pos": [
+   8.15,
+   0.05,
+   19.0
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Wan",
+  "rank": null,
+  "task": "Kalendar & atur cara",
+  "pos": [
+   15.74,
+   1.67,
+   11.979999999999999
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Daniel",
+  "rank": null,
+  "task": "Data & jadual",
+  "pos": [
+   17.26,
+   1.67,
+   11.979999999999999
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Irfan",
+  "rank": null,
+  "task": "Peraturan",
+  "pos": [
+   14.35,
+   2.05,
+   12.6
+  ]
+ },
+ {
+  "kind": "bubble",
+  "text": "Bos nak bola jaring 4-1-4",
+  "pos": [
+   14.35,
+   2.75,
+   12.6
+  ]
+ },
+ {
+  "kind": "bubble",
+  "text": "Ok, saya anjak kalendar ke depan",
+  "pos": [
+   15.74,
+   2.35,
+   11.979999999999999
+  ]
+ },
+ {
+  "kind": "bubble",
+  "text": "Saya semak masa tak bertindih",
+  "pos": [
+   17.26,
+   2.35,
+   11.979999999999999
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Pod Data & Dokumen",
+  "pos": [
+   16.5,
+   0.05,
+   18.9
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Haziq",
+  "rank": null,
+  "task": "Komiti & manual",
+  "pos": [
+   1.75,
+   1.67,
+   25.2
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Rehat Atlet",
+  "pos": [
+   4.8,
+   0.05,
+   27.4
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Bilik Mesyuarat Aras 1",
+  "pos": [
+   13.1,
+   0.05,
+   27.4
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Kaunter",
+  "pos": [
+   18.85,
+   0.05,
+   23.5
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Lif & Tangga",
+  "pos": [
+   27.8,
+   0.05,
+   26.6
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Tandas",
+  "pos": [
+   -2.5,
+   0.05,
+   10.4
+  ]
+ }
+]

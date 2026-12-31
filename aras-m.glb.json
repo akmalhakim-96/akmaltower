@@ -1,0 +1,276 @@
+[
+ {
+  "kind": "zone",
+  "text": "Tandas",
+  "pos": [
+   -2.2,
+   0.05,
+   -19.0
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Surau Wanita",
+  "pos": [
+   -1.0,
+   0.05,
+   -11.6
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Pod Dismissal & PAJSK",
+  "pos": [
+   6.8,
+   0.05,
+   -17.5
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Pusat Data AI",
+  "pos": [
+   11.7,
+   0.05,
+   -22.0
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Bilik Meeting Aras M",
+  "pos": [
+   17.95,
+   0.05,
+   -18.0
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Pod Teknologi",
+  "pos": [
+   25.4,
+   0.05,
+   -17.5
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Pod Web Sekolah",
+  "pos": [
+   8.2,
+   0.05,
+   -8.3
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "AI Utama",
+  "pos": [
+   17.3,
+   0.05,
+   -8.45
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Pantri & Kafe",
+  "pos": [
+   16.5,
+   0.05,
+   -0.9
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Ruang Santai",
+  "pos": [
+   8.2,
+   0.05,
+   -0.9
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Bilik Manager",
+  "pos": [
+   27.6,
+   0.05,
+   -7.9
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Sudut Bincang",
+  "pos": [
+   24.0,
+   0.05,
+   -9.6
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Lif",
+  "pos": [
+   23.0,
+   0.05,
+   -1.3
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Tangga",
+  "pos": [
+   28.2,
+   0.05,
+   -3.4
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Aiman",
+  "rank": null,
+  "task": "Dismissal",
+  "pos": [
+   6.02,
+   1.55,
+   -22.14
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Fikri",
+  "rank": null,
+  "task": "PAJSK",
+  "pos": [
+   7.58,
+   1.55,
+   -22.14
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Hana",
+  "rank": null,
+  "task": "Dismissal",
+  "pos": [
+   5.2,
+   1.91,
+   -22.6
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Liyana",
+  "rank": null,
+  "task": "One Stop Center",
+  "pos": [
+   7.42,
+   1.55,
+   -12.54
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Mira",
+  "rank": null,
+  "task": "School Meal",
+  "pos": [
+   8.98,
+   1.55,
+   -12.54
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Rizal",
+  "rank": null,
+  "task": "Lab Komputer",
+  "pos": [
+   24.62,
+   1.55,
+   -22.14
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Nadia",
+  "rank": null,
+  "task": "PAJSK",
+  "pos": [
+   15.6,
+   1.91,
+   -2.7
+  ]
+ },
+ {
+  "kind": "bubble",
+  "text": "Markah PAJSK koko dah masuk?",
+  "pos": [
+   15.6,
+   2.51,
+   -2.7
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Syafiq",
+  "rank": null,
+  "task": "Sistem Koko",
+  "pos": [
+   16.7,
+   1.91,
+   -2.0
+  ]
+ },
+ {
+  "kind": "bubble",
+  "text": "Dah, saya hantar dari Sistem Koko",
+  "pos": [
+   16.7,
+   2.51,
+   -2.0
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Tuah",
+  "rank": null,
+  "task": "Game Sejarah",
+  "pos": [
+   7.0,
+   1.55,
+   -5.2
+  ]
+ },
+ {
+  "kind": "bubble",
+  "text": "Game Sejarah boleh tayang di Glass TV?",
+  "pos": [
+   7.0,
+   2.15,
+   -5.2
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Danish",
+  "rank": null,
+  "task": "Glass TV",
+  "pos": [
+   9.4,
+   1.91,
+   -3.6
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Amirul",
+  "rank": "Manager",
+  "task": "Pantau semua web Aras M",
+  "pos": [
+   28.7,
+   1.55,
+   -12.75
+  ]
+ }
+]

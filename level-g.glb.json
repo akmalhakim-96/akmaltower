@@ -1,0 +1,278 @@
+[
+ {
+  "kind": "zone",
+  "text": "Pintu masuk utama",
+  "pos": [
+   5.95,
+   0.05,
+   -0.8
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Aisyah",
+  "rank": null,
+  "task": "Penyambut tetamu",
+  "pos": [
+   12.899999618530273,
+   1.409999966621399,
+   -6.849999904632568
+  ],
+  "col": "#0b63b4"
+ },
+ {
+  "kind": "bubble",
+  "text": "Selamat datang! Sila daftar ya",
+  "pos": [
+   12.899999618530273,
+   2.0399999618530273,
+   -6.849999904632568
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Kaunter penyambut tetamu",
+  "pos": [
+   15.9,
+   0.05,
+   -4.4
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Ruang tetamu",
+  "pos": [
+   7.6,
+   0.05,
+   -2.4
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Bilik meeting aras",
+  "pos": [
+   1.4,
+   0.05,
+   0.35
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Zara",
+  "rank": null,
+  "task": "Peti surat",
+  "pos": [
+   2.5999999046325684,
+   1.409999966621399,
+   -23.200000762939453
+  ],
+  "col": "#7d5ba6"
+ },
+ {
+  "kind": "zone",
+  "text": "Peti surat",
+  "pos": [
+   2.7,
+   0.05,
+   -19.4
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Tandas",
+  "pos": [
+   -1.75,
+   0.05,
+   -17.6
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Nurul",
+  "rank": null,
+  "task": "Pereka dalaman",
+  "pos": [
+   8.7,
+   1.83,
+   -21.2
+  ],
+  "col": "#0b63b4"
+ },
+ {
+  "kind": "bubble",
+  "text": "Meja Hanis siap esok?",
+  "pos": [
+   7.6,
+   3.31,
+   -21.2
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Khairul",
+  "rank": null,
+  "task": "Fasiliti",
+  "pos": [
+   11.0,
+   1.83,
+   -21.0
+  ],
+  "col": "#0b63b4"
+ },
+ {
+  "kind": "bubble",
+  "text": "Boleh, kerusi sampai pagi ni",
+  "pos": [
+   12.2,
+   3.31,
+   -21.0
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Pantri & ruang santai",
+  "pos": [
+   9.8,
+   0.05,
+   -18.85
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Stor fasiliti & cetak",
+  "pos": [
+   16.8,
+   0.05,
+   -19.75
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Irsyad",
+  "rank": null,
+  "task": "Pereka 3D · Drone layout 3D",
+  "pos": [
+   24.399999618530273,
+   1.409999966621399,
+   -22.899999618530273
+  ],
+  "col": "#0b63b4"
+ },
+ {
+  "kind": "zone",
+  "text": "Studio 3D Irsyad",
+  "pos": [
+   25.2,
+   0.05,
+   -17.7
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Lif & tangga",
+  "pos": [
+   27.0,
+   0.05,
+   -2.6
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Meja reka & bahan",
+  "pos": [
+   18.2,
+   0.05,
+   -12.4
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Laman dalam",
+  "pos": [
+   7.0,
+   0.05,
+   -11.7
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Ruang kolaborasi",
+  "pos": [
+   21.3,
+   0.05,
+   -6.7
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Arkitek Zafran",
+  "rank": null,
+  "task": "Meja sementara",
+  "pos": [
+   17.649999618530273,
+   1.409999966621399,
+   3.179999828338623
+  ],
+  "col": "#3a4f6b"
+ },
+ {
+  "kind": "zone",
+  "text": "Pod Pasukan Admin",
+  "pos": [
+   20.4,
+   0.05,
+   6.3
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Hanis",
+  "rank": null,
+  "task": "Pegawai data guru (baru)",
+  "pos": [
+   17.5,
+   1.409999966621399,
+   9.09999942779541
+  ],
+  "col": "#0b63b4"
+ },
+ {
+  "kind": "bubble",
+  "text": "Senarai guru rasmi: tunggu link Sir",
+  "pos": [
+   17.5,
+   2.0999999046325684,
+   9.09999942779541
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Kabinet rekod guru & meja Hanis",
+  "pos": [
+   17.6,
+   0.05,
+   12.0
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Syahmi",
+  "rank": "Manager",
+  "task": "Ketua Administration",
+  "pos": [
+   26.200000762939453,
+   1.409999966621399,
+   3.5999999046325684
+  ],
+  "col": "#0b63b4"
+ },
+ {
+  "kind": "zone",
+  "text": "Bilik Manager Syahmi",
+  "pos": [
+   26.2,
+   0.05,
+   12.0
+  ]
+ }
+]

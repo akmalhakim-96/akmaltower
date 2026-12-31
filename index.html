@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Office Akmal Tower</title>
+<meta name="theme-color" content="#0a1430">
+<meta name="description" content="Office 3D AI agent Akmal Tower">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Akmal Tower">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body>
+<div id="app">
+  <div id="stage"></div>
+  <div id="labels"></div>
+
+  <header id="top">
+    <div class="brand"><span class="logo"><img src="akmal-tanda.png" alt=""></span><div><b id="nama">Akmal Tower</b><small id="sub">Office AI agent</small></div></div>
+    <div class="chips">
+      <button class="chip" id="c-cuaca" title="Cuaca Shah Alam"><span class="dot"></span><span id="t-cuaca">Shah Alam</span></button>
+      <button class="chip" id="c-masa" title="Waktu Malaysia"><span id="t-masa">--:--</span></button>
+      <button class="chip ic" id="c-bunyi" aria-pressed="true" title="Bunyi"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="wave" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/></svg></button>
+      <button class="chip ic" id="c-tetapan" title="Tetapan"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg></button>
+    </div>
+  </header>
+
+  <!-- LUAR: pil aras -->
+  <nav id="aras" aria-label="Aras bangunan"></nav>
+  <section id="kad-aras" class="kad" hidden>
+    <div class="kad-kepala"><span class="pil-besar" id="ka-kod">G</span><div><h2 id="ka-tajuk">Level G</h2><p id="ka-ket"></p></div></div>
+    <ul id="ka-senarai"></ul>
+    <button class="btn utama" id="ka-masuk">Masuk ke dalam</button>
+    <button class="btn" id="ka-jalan" hidden>Jalan sendiri di aras ini</button>
+  </section>
+  <button class="btn utama" id="b-jalan"><svg viewBox="0 0 24 24"><circle cx="13" cy="4.5" r="2"/><path d="M9 21l2.5-7 2.5 2.5V21M8 12l2-4 4 1 2 3 3 1M11.5 14l-1-5"/></svg>Jalan masuk Akmal Tower</button>
+  <div id="petunjuk" class="petunjuk">Pilih aras di kiri untuk lihat lantai, kemudian tekan Masuk</div>
+
+  <!-- DALAM -->
+  <div id="jalan-ui" hidden>
+    <div class="j-bar">
+      <button class="btn kecil" id="j-pasukan">Pasukan</button>
+      <button class="btn kecil meet" id="j-meet">Meeting</button>
+      <button class="btn kecil" id="j-atas">Pandangan atas</button>
+      <button class="btn kecil" id="j-keluar">Keluar bangunan</button>
+    </div>
+    <div id="js" class="js" aria-label="Joystick jalan"><i></i></div>
+    <div id="j-petua" class="j-petua"><span class="pc">W A S D atau anak panah untuk jalan · Shift untuk lari · seret tetikus untuk pusing kamera · roda untuk zum</span><span class="hp">Tolak bulatan kiri untuk jalan · seret skrin untuk pusing kamera · tolak habis untuk lari</span></div>
+    <section id="lif" class="kad lif" hidden>
+      <div class="lif-kepala"><span class="lif-skrin" id="lif-skrin">G</span><div><b>Lif Akmal Tower</b><small>Pilih aras</small></div><button class="lif-x" id="lif-tutup" aria-label="Tutup">×</button></div>
+      <div id="lif-butang" class="lif-butang"></div>
+    </section>
+  </div>
+  <div id="lif-tirai" aria-hidden="true"><div class="lt-pintu kiri"></div><div class="lt-pintu kanan"></div><div class="lt-skrin"><small id="lt-arah">▲</small><span id="lt-nombor">G</span><em id="lt-ket"></em></div></div>
+  <aside id="pasukan" class="panel-kiri" hidden>
+    <div class="pk-kepala"><b id="pk-tajuk">Pasukan</b><span id="pk-bil"></span></div>
+    <div id="pk-senarai"></div>
+  </aside>
+  <button id="b-pasukan" class="btn bulat" hidden aria-label="Senarai pasukan"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c.8-3.2 3.2-5 6-5s5.2 1.8 6 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.5-.4 4.8 1 5.5 4.3"/></svg></button>
+  <nav id="alat" hidden></nav>
+
+  <aside id="chat" aria-hidden="true">
+    <div class="ch-kepala">
+      <div class="muka" id="ch-muka"></div>
+      <div class="ch-nama"><b id="ch-nama">Nama</b><span id="ch-pangkat" title="Tekan untuk ubah pangkat"></span><small id="ch-tugas"></small></div>
+      <button class="btn kecil tamat" id="ch-tamat" hidden>Tamat meeting</button><button class="btn bulat kecil" id="ch-tutup" aria-label="Tutup"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <div id="ch-log" aria-live="polite"></div>
+    <form id="ch-borang" autocomplete="off">
+      <input id="ch-input" placeholder="Tulis mesej…" aria-label="Mesej">
+      <button class="btn utama" id="ch-hantar" aria-label="Hantar"><svg viewBox="0 0 24 24"><path d="M4 12l16-8-6 16-2.5-6.5z"/></svg></button>
+    </form>
+    <p class="ch-nota">Watak dalam office maya. Jawapan dijana Claude, bukan kerja sebenar.</p>
+  </aside>
+
+  <div id="tetapan" class="kad kecil-kad" hidden>
+    <h3>Suasana</h3>
+    <label>Masa <select id="s-masa"><option value="auto">Ikut waktu Malaysia</option><option value="siang">Siang</option><option value="malam">Malam</option></select></label>
+    <label>Cuaca <select id="s-cuaca"><option value="auto">Ikut Shah Alam</option><option value="cerah">Cerah</option><option value="hujan">Hujan</option></select></label>
+    <label>Nama bangunan <input id="s-nama" maxlength="40"></label>
+    <button class="btn" id="s-semak">Semak cuaca sekarang</button>
+  </div>
+
+  <div id="toast" role="status"></div>
+  <div id="tirai"></div>
+  <div id="muat"><div class="m-logo"><img src="akmal-tanda.png" alt=""></div><img class="m-nama" src="akmal-nama.png" alt="Akmal Tower"><p id="m-teks">Memuatkan bangunan…</p><div class="m-bar"><i id="m-isi"></i></div></div>
+</div>
+<script type="module" src="app.js"></script>
+<script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));</script>
+</body>
+</html>

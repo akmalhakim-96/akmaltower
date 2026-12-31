@@ -1,0 +1,183 @@
+[
+ {
+  "kind": "zone",
+  "text": "Tandas",
+  "pos": [
+   -2.375,
+   0.05,
+   5.3
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Bilik Meeting Koko",
+  "pos": [
+   6.4,
+   0.05,
+   4.9
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Dinding Infografik Koko",
+  "pos": [
+   19.0,
+   0.05,
+   1.0
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Danial",
+  "rank": null,
+  "task": "Infografik Koko",
+  "pos": [
+   11.22,
+   1.62,
+   8.35
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Haikal",
+  "rank": null,
+  "task": "Senarai nama pendaftaran koko",
+  "pos": [
+   11.22,
+   1.62,
+   10.85
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Sofea",
+  "rank": null,
+  "task": "Markah PAJSK",
+  "pos": [
+   12.78,
+   1.62,
+   8.35
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Izzati",
+  "rank": null,
+  "task": "Kos pendaftaran unit uniform",
+  "pos": [
+   12.78,
+   1.62,
+   10.85
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Pod Kokurikulum",
+  "pos": [
+   12.0,
+   0.05,
+   12.0
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Papan Markah PAJSK",
+  "pos": [
+   6.3,
+   0.05,
+   10.2
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Kokurikulum Sekolah Tinta",
+  "rank": null,
+  "task": "Sesi Claude Code · web Kokurikulum",
+  "pos": [
+   19.0,
+   1.62,
+   9.45
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Meja Web Kokurikulum",
+  "pos": [
+   19.0,
+   0.05,
+   11.6
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Kaunter Pendaftaran",
+  "pos": [
+   27.5,
+   0.05,
+   7.8
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Stor Unit Beruniform",
+  "pos": [
+   27.2,
+   0.05,
+   15.0
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Galeri Kelab & Persatuan",
+  "pos": [
+   -3.8,
+   0.05,
+   15.25
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Sudut Sukan & Permainan",
+  "pos": [
+   -2.5,
+   0.05,
+   24.4
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Pantri Koko",
+  "pos": [
+   6.9,
+   0.05,
+   24.4
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Bilik Trofi Koko",
+  "pos": [
+   13.25,
+   0.05,
+   24.4
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Laman Aktiviti",
+  "pos": [
+   15.8,
+   0.05,
+   30.0
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Lif & tangga",
+  "pos": [
+   25.75,
+   0.05,
+   23.55
+  ]
+ }
+]

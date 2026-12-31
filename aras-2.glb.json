@@ -1,0 +1,201 @@
+[
+ {
+  "kind": "person",
+  "text": "Syamil",
+  "rank": null,
+  "task": "Pendaftaran ahli",
+  "pos": [
+   7.819999999999999,
+   1.48,
+   4.1
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Azli",
+  "rank": null,
+  "task": "Aktiviti",
+  "pos": [
+   7.819999999999999,
+   1.48,
+   6.5
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Pod Pasukan Pengakap",
+  "pos": [
+   8.6,
+   0.05,
+   7.9
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Meja kosong · hire baru",
+  "pos": [
+   17.6,
+   0.05,
+   7.9
+  ]
+ },
+ {
+  "kind": "bubble",
+  "text": "Tarikh kem anjak ke 13 Mac",
+  "pos": [
+   6.0,
+   2.75,
+   6.5
+  ]
+ },
+ {
+  "kind": "bubble",
+  "text": "Ok, borang daftar saya ubah",
+  "pos": [
+   7.4,
+   2.55,
+   4.1
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Sudut Lencana",
+  "pos": [
+   1.9,
+   0.05,
+   9.9
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Sudut Gear & Papan Aktiviti",
+  "pos": [
+   26.3,
+   0.05,
+   10.6
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Denai Kayu (koridor)",
+  "pos": [
+   8.0,
+   0.05,
+   13.4
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Wan",
+  "rank": null,
+  "task": "Laporan aktiviti",
+  "pos": [
+   2.6,
+   1.48,
+   19.95
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Jinggo",
+  "rank": null,
+  "task": "Sijil pengakap",
+  "pos": [
+   4.52,
+   1.48,
+   21.6
+  ]
+ },
+ {
+  "kind": "bubble",
+  "text": "Laporan kem saya sync dengan Azli",
+  "pos": [
+   1.3,
+   2.25,
+   19.95
+  ]
+ },
+ {
+  "kind": "bubble",
+  "text": "Sijil ikut tarikh kem baru",
+  "pos": [
+   5.8,
+   2.3,
+   21.6
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Tapak Perkhemahan (santai)",
+  "pos": [
+   2.4,
+   0.05,
+   25.6
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Bilik Mesyuarat Pengakap",
+  "pos": [
+   11.0,
+   0.05,
+   25.6
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Rasfan",
+  "rank": "Manager",
+  "task": "Website pengakap",
+  "pos": [
+   18.375,
+   1.48,
+   17.75
+  ]
+ },
+ {
+  "kind": "bubble",
+  "text": "Saya report pada CEO petang ni",
+  "pos": [
+   20.2,
+   2.25,
+   18.8
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Bilik Manager Rasfan",
+  "pos": [
+   18.4,
+   0.05,
+   25.6
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Dapur Kem (pantri)",
+  "pos": [
+   27.8,
+   0.05,
+   18.7
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Lif & tangga",
+  "pos": [
+   26.5,
+   0.05,
+   27.4
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Tandas",
+  "pos": [
+   -2.4,
+   0.05,
+   10.6
+  ]
+ }
+]
