@@ -1,5 +1,5 @@
-// Akmal Tower PWA, versi 955c4522a2
-const V = 'akmal-955c4522a2'; const ASAS = ["./", "index.html", "app.js", "style.css", "manifest.webmanifest", "icon-192.png", "icon-512.png", "favicon.png", "akmal-banner.jpg", "akmal-logo-fasad.png", "akmal-nama.png", "akmal-papan.jpg", "akmal-tanda.png"];
+// Akmal Tower PWA, versi b2a58b5fdf
+const V = 'akmal-b2a58b5fdf'; const ASAS = ["./", "index.html", "app.js", "style.css", "manifest.webmanifest", "icon-192.png", "icon-512.png", "favicon.png", "akmal-banner.jpg", "akmal-logo-fasad.png", "akmal-nama.png", "akmal-papan.jpg", "akmal-tanda.png"];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(V).then((c) => c.addAll(ASAS)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((k) => Promise.all(k.filter((n) => n !== V).map((n) => caches.delete(n)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', (e) => {

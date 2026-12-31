@@ -43,18 +43,27 @@
     <button class="btn" id="ka-jalan" hidden>Jalan sendiri di aras ini</button>
   </section>
   <button class="btn utama" id="b-jalan"><svg viewBox="0 0 24 24"><circle cx="13" cy="4.5" r="2"/><path d="M9 21l2.5-7 2.5 2.5V21M8 12l2-4 4 1 2 3 3 1M11.5 14l-1-5"/></svg>Jalan masuk Akmal Tower</button>
-  <div id="petunjuk" class="petunjuk">Pilih aras di kiri untuk lihat lantai, kemudian tekan Masuk</div>
+  <div id="petunjuk" class="petunjuk">Tekan bangunan untuk lihat layout semua aras, atau pilih aras di kiri</div>
 
   <!-- DALAM -->
   <div id="jalan-ui" hidden>
     <div class="j-bar">
       <button class="btn kecil" id="j-pasukan">Pasukan</button>
       <button class="btn kecil meet" id="j-meet">Meeting</button>
-      <button class="btn kecil" id="j-atas">Pandangan atas</button>
-      <button class="btn kecil" id="j-keluar">Keluar bangunan</button>
+      <button class="btn kecil" id="j-atas"><span class="pj">Pandangan atas</span><span class="pd">Atas</span></button>
+      <button class="btn kecil" id="j-keluar"><span class="pj">Keluar bangunan</span><span class="pd">Keluar</span></button>
+    </div>
+    <div id="j-kam" class="j-kam" aria-label="Kawal kamera">
+      <button class="kb" data-kam="kiri" aria-label="Pusing kamera ke kiri"><svg viewBox="0 0 24 24"><path d="M9 7H4V2"/><path d="M4.6 7A8.5 8.5 0 1 1 3.5 13"/></svg></button>
+      <button class="kb" data-kam="naik" aria-label="Kamera lebih tinggi"><svg viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></svg></button>
+      <button class="kb" data-kam="kanan" aria-label="Pusing kamera ke kanan"><svg viewBox="0 0 24 24"><path d="M15 7h5V2"/><path d="M19.4 7A8.5 8.5 0 1 0 20.5 13"/></svg></button>
+      <button class="kb" data-kam="jauh" aria-label="Zum jauh"><svg viewBox="0 0 24 24"><path d="M6 12h12"/></svg></button>
+      <button class="kb" data-kam="turun" aria-label="Kamera lebih rendah"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>
+      <button class="kb" data-kam="dekat" aria-label="Zum dekat"><svg viewBox="0 0 24 24"><path d="M6 12h12M12 6v12"/></svg></button>
+      <button class="kb ikut" id="jk-ikut" aria-pressed="true">Kamera ikut Sir</button>
     </div>
     <div id="js" class="js" aria-label="Joystick jalan"><i></i></div>
-    <div id="j-petua" class="j-petua"><span class="pc">W A S D atau anak panah untuk jalan · Shift untuk lari · seret tetikus untuk pusing kamera · roda untuk zum</span><span class="hp">Tolak bulatan kiri untuk jalan · seret skrin untuk pusing kamera · tolak habis untuk lari</span></div>
+    <div id="j-petua" class="j-petua"><span class="pc">W A S D atau anak panah untuk jalan · Shift untuk lari · seret tetikus atau butang kamera di kanan untuk pusing · roda untuk zum</span><span class="hp">Bulatan kiri untuk jalan · seret skrin atau butang kanan untuk kawal kamera · cubit untuk zum</span></div>
     <section id="lif" class="kad lif" hidden>
       <div class="lif-kepala"><span class="lif-skrin" id="lif-skrin">G</span><div><b>Lif Akmal Tower</b><small>Pilih aras</small></div><button class="lif-x" id="lif-tutup" aria-label="Tutup">×</button></div>
       <div id="lif-butang" class="lif-butang"></div>
@@ -67,6 +76,11 @@
   </aside>
   <button id="b-pasukan" class="btn bulat" hidden aria-label="Senarai pasukan"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c.8-3.2 3.2-5 6-5s5.2 1.8 6 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.5-.4 4.8 1 5.5 4.3"/></svg></button>
   <nav id="alat" hidden></nav>
+  <section id="menu-aras" class="menu-aras" hidden aria-label="Tukar aras">
+    <div class="ma-kepala"><b>Tukar aras</b><small>Terus naik lif ke aras lain</small></div>
+    <div id="ma-senarai" class="ma-senarai"></div>
+  </section>
+  <button id="b-pecah-tutup" class="btn pecah-tutup" hidden>Tutup layout</button>
 
   <aside id="chat" aria-hidden="true">
     <div class="ch-kepala">
@@ -74,6 +88,7 @@
       <div class="ch-nama"><b id="ch-nama">Nama</b><span id="ch-pangkat" title="Tekan untuk ubah pangkat"></span><small id="ch-tugas"></small></div>
       <button class="btn kecil tamat" id="ch-tamat" hidden>Tamat meeting</button><button class="btn bulat kecil" id="ch-tutup" aria-label="Tutup"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
     </div>
+    <div id="ch-kerja" class="ch-kerja"><div class="ck-atas"><span class="ck-status" id="ck-status"><i></i><span>Di meja</span></span><small>Kerja sekarang</small></div><b id="ck-kini"></b><ul id="ck-senarai"></ul></div>
     <div id="ch-log" aria-live="polite"></div>
     <form id="ch-borang" autocomplete="off">
       <input id="ch-input" placeholder="Tulis mesej…" aria-label="Mesej">
