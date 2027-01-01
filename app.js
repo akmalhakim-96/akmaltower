@@ -21,9 +21,11 @@ const ARAS_INFO = [
   { kod: '1', id: 'L1', tajuk: 'Aras 1 · Sport Tinta', ket: 'Manager Hafiz · reka bentuk Arkitek Qistina', fail: 'aras-1.glb', y: 9.6 },
   { kod: '2', id: 'L2', tajuk: 'Aras 2 · Pengakap', ket: 'Manager Rasfan · reka bentuk Arkitek Adam', fail: 'aras-2.glb', y: 13.7 },
   { kod: '3', id: 'L3', tajuk: 'Aras 3 · Duty & Relief', ket: 'Manager Harris · reka bentuk Arkitek Balqis', fail: 'aras-3.glb', y: 17.9 },
-  { kod: 'K', id: 'LK', tajuk: 'Aras Koko · Kokurikulum', ket: 'Danial, Sofea, Haikal, Izzati · reka bentuk Arkitek Zafran', fail: 'aras-koko.glb', y: 19.9 },
+  { kod: 'S', id: 'LS', tajuk: 'Aras Storm Hockey · Storm Hockey Academy', ket: 'Coach Fathi · reka bentuk Arkitek Zafran', fail: 'aras-storm.glb', y: 19.2 },
+  { kod: 'K', id: 'LK', tajuk: 'Aras Koko · Kokurikulum', ket: 'Danial, Sofea, Haikal, Izzati · reka bentuk Arkitek Zafran', fail: 'aras-koko.glb', y: 20.5 },
   { kod: '4', id: 'L4', tajuk: 'Aras 4 · Pejabat Board', ket: 'Board of Director Akmal · CEO Naquib · reka bentuk Arkitek Zafran', fail: 'aras-4.glb', y: 21.8 },
 ];
+const namaAras = (A) => A.kod === 'G' ? 'Level G' : A.kod === 'K' ? 'Aras Koko' : A.kod === 'S' ? 'Aras Storm' : 'Aras ' + A.kod;
 const PASUKAN = {
   G: [
     { id: 'Syahmi', nama: 'Syahmi', pangkat: 'Manager', tugas: 'Ketua Administration', warna: '#26456e', cakap: ['Laporan harian aras G dah naik ke TV', 'Meja baru untuk Hanis dah sedia?', 'Esok kita semak susun atur lobi'] },
@@ -78,6 +80,13 @@ const PASUKAN = {
     { id: 'Iman', nama: 'Iman', tugas: 'Video panduan', warna: '#c0701f', cakap: ['Video panduan relief dah siap', 'Saya rakam di studio petang ni', 'Panduan duty versi baru sedang edit'] },
     { id: 'Nayla', nama: 'Nayla', tugas: 'Web papan relief TV', warna: '#3f7fb8', cakap: ['Papan relief TV dah kemas kini', 'Relief hari ni saya naikkan ke semua TV', 'Saya lapor papan relief pada Manager Harris'] },
     { id: 'Sofia', nama: 'Sofia', tugas: 'Duty Jumaat', warna: '#e39a4a', cakap: ['Duty Jumaat dah lengkap', 'Saya semak giliran pintu pagar', 'Senarai duty saya hantar pada Harris'] },
+  ],
+  LS: [
+    { id: 'Fathi', nama: 'Fathi', pangkat: 'Coach', tugas: 'Ketua Storm Hockey Academy', warna: '#1A202C', cakap: ['One Team. One Storm.', 'Disiplin, Semangat, Prestasi', 'Kerja media minggu ni saya semak petang ni'] },
+    { id: 'Aina', nama: 'Aina', tugas: 'Pelan kandungan TikTok sebulan', warna: '#FC6E04', cakap: ['Pelan TikTok sebulan dah atas skrin', 'Minggu ni kita post skill dan drill', 'Jadual posting saya kemas kini'] },
+    { id: 'Fikri', nama: 'Fikri', tugas: 'Templat video highlight perlawanan', warna: '#1D2124', cakap: ['Templat highlight ikut warna Storm', 'Intro video oren dan hitam dah siap', 'Highlight perlawanan saya susun ikut babak'] },
+    { id: 'Nadia', nama: 'Nadia', tugas: 'Foto perlawanan & suntingan gambar', warna: '#1D2124', cakap: ['Foto perlawanan dah saya pilih', 'Suntingan gambar ikut gaya Storm', 'Gambar terbaik saya hantar pada Aina'] },
+    { id: 'Iman', nama: 'Iman', tugas: 'Slaid pembentangan idea', warna: '#FC6E04', cakap: ['Slaid idea media sedang saya susun', 'Slaid ikut gaya Storm, oren dan hitam', 'Slaid siap untuk Coach Fathi semak'] },
   ],
   LK: [
     { id: 'Danial', nama: 'Danial', tugas: 'Infografik Koko', warna: '#12836b', cakap: ['Infografik koko minggu ni saya susun', 'Dinding infografik dah dikemas kini', 'Warna infografik ikut tema Koko'] },
@@ -149,6 +158,16 @@ const LALUAN = {
       agenda: [['Harris', 'Agenda: jadual duty & relief minggu depan'], ['Farah', 'App relief dah sync ke semua TV'], ['Nayla', 'Papan relief TV dah naik untuk esok'], ['Sofia', 'Duty Jumaat lengkap, tiada kosong'], ['Iman', 'Video panduan relief siap untuk guru'], ['Harris', 'Bagus. Saya report pada CEO Naquib']] },
     kamera: { Gambaran: null, 'Papan Jadual Duty': [12, -1.6], 'Pod Jadual & Relief': [9.2, -6.6], 'Meja Nayla': [16.3, -6.6], 'Papan Relief Live': [25.9, -2.5], 'Studio Video': [-3.6, -11.7], Pantri: [-3.5, -20.5], 'Ruang Santai': [6, -21.5], 'Bilik Fokus': [15.2, -14.2], 'Sudut Bincang': [22.6, -15], 'Bilik Manager': [28.4, -13.5], 'Bilik meeting': [16.1, -27.2] },
     pusat: [12, -15.4], saiz: 42, sambut: 'Harris',
+  },  LS: {
+    jalan: {},
+    graf: { nod: { a0: [8.5, -6.6], ai: [11.22, -6.6], fk: [12.78, -6.6], a1: [15.0, -6.6], k1: [15.0, -10.6], nd: [11.22, -12.4], im: [12.78, -12.4], b0: [9.2, -12.4], b1: [14.4, -12.4], fc: [23.6, -6.6], fb: [25.6, -6.5], fa: [25.6, -3.25] },
+      sisi: [['a0', 'ai'], ['ai', 'fk'], ['fk', 'a1'], ['a1', 'k1'], ['nd', 'im'], ['nd', 'b0'], ['b0', 'a0'], ['im', 'b1'], ['b1', 'k1'], ['a1', 'fc'], ['fc', 'fb'], ['fb', 'fa']],
+      masuk: { Aina: 'ai', Fikri: 'fk', Nadia: 'nd', Iman: 'im', Fathi: 'fa' }, tuju: 'a0' },
+    meeting: { ketua: 'Fathi', pintu: [B(8.5, -4.6)],
+      kerusi: [[9.8, -3.75, 0, 0, [[9.8, -4.6]]], [8.36, -3.75, 0, 0, [[8.36, -4.6]]], [11.24, -3.75, 0, 0, [[11.24, -4.6]]], [6.92, -3.75, 0, 0, [[6.92, -4.6]]], [12.68, -3.75, 0, 0, [[12.68, -4.6]]]],
+      agenda: [['Fathi', 'Agenda: kerja media Storm Hockey minggu ni'], ['Aina', 'Pelan kandungan TikTok sebulan dah siap draf'], ['Fikri', 'Templat video highlight perlawanan ikut warna Storm'], ['Nadia', 'Foto perlawanan dah saya sunting'], ['Iman', 'Slaid pembentangan idea hampir siap'], ['Fathi', 'Bagus. One Team. One Storm.']] },
+    kamera: { Gambaran: null, 'Dinding Logo Storm': [19, -1.6], 'Pod Storm Media': [12, -9.6], 'Skrin Pelan TikTok': [18.7, -7.6], 'Skrin Templat Highlight': [6.4, -8.4], 'Bilik Coach Fathi': [27.5, -4.6], 'Studio Slaid & Foto': [27.2, -11.6], 'Bilik Kit & Foto': [-3.8, -12], 'Padang Latihan Mini': [-2.5, -20], Pantri: [6.9, -20], 'Bilik Trofi': [13.2, -20], 'Laman Storm': [15.8, -27.6], 'Bilik meeting': [9.8, -2.75] },
+    pusat: [11.5, -15.1], saiz: 42, sambut: 'Fathi',
   },  LK: {
     jalan: {},
     graf: { nod: { a0: [8.5, -6.6], dn: [11.22, -6.6], sf: [12.78, -6.6], a1: [15.0, -6.6], k1: [15.0, -10.6], kk: [19.0, -10.6], hk: [11.22, -12.4], iz: [12.78, -12.4], b0: [9.2, -12.4], b1: [14.4, -12.4] },
@@ -314,7 +333,7 @@ async function muatLuar(prog) {
     const m = new THREE.MeshBasicMaterial({ color: 0x4fb3ff, transparent: true, opacity: 0.18, depthWrite: false, side: THREE.DoubleSide });
     const p = new THREE.Mesh(new THREE.BoxGeometry(sz.x + 1.2, 0.35, sz.z + 1.2), m); p.position.set(cn.x, A.y, cn.z);
     const e = new THREE.LineSegments(new THREE.EdgesGeometry(p.geometry), new THREE.LineBasicMaterial({ color: 0x7fd0ff, transparent: true, opacity: 0.8 })); p.add(e);
-    const div = document.createElement('div'); div.className = 'lbl-aras'; div.textContent = A.kod === 'G' ? 'Level G' : A.kod === 'K' ? 'Aras Koko' : 'Aras ' + A.kod; const L = new CSS2DObject(div); L.position.set(sz.x / 2 + 1, 0.4, sz.z / 2 + 1); div.style.opacity = 0; p.add(L);
+    const div = document.createElement('div'); div.className = 'lbl-aras'; div.textContent = namaAras(A); const L = new CSS2DObject(div); L.position.set(sz.x / 2 + 1, 0.4, sz.z / 2 + 1); div.style.opacity = 0; p.add(L);
     p.userData = { A, m, e, div }; luar.papak.add(p);
   }
   luar.pusat = cn; luar.saiz = sz; luar.siap = true;
@@ -593,7 +612,7 @@ function fokus(id) { const a = dalam.orang[id]; if (!a) return; const w = a.o.ge
 // ---------------------------------------------------------------- mod & navigasi
 let MOD = 'luar', ARAS_PILIH = null;
 function binaPil() {
-  $('aras').innerHTML = ARAS_INFO.map((A) => `<button class="pil${A.fail ? '' : ' bina'}" data-k="${A.kod}"><i>${A.kod}</i><span>${A.kod === 'G' ? 'Level G' : A.kod === 'K' ? 'Aras Koko' : 'Aras ' + A.kod}<small></small></span></button>`).join('');
+  $('aras').innerHTML = ARAS_INFO.map((A) => `<button class="pil${A.fail ? '' : ' bina'}" data-k="${A.kod}"><i>${A.kod}</i><span>${namaAras(A)}<small></small></span></button>`).join('');
   [...$('aras').children].forEach((b, i) => { const A = ARAS_INFO[i]; b.querySelector('small').textContent = A.tajuk.split('·')[1].trim(); b.onclick = () => pilihAras(A); });
 }
 function pilihAras(A) {
@@ -688,7 +707,7 @@ async function pecahAras() {
   toast('Menyusun layout semua aras…');
   if (!PECAH.item.length) for (const A of ARAS_INFO) {
     const g = new THREE.Group(); g.userData.pecahA = A; g.visible = false; PECAH.kump.add(g);
-    const div = document.createElement('div'); div.className = 'lbl-pecah'; div.textContent = A.kod === 'G' ? 'Level G' : A.kod === 'K' ? 'Aras Koko' : 'Aras ' + A.kod; const sm = document.createElement('small'); sm.textContent = A.tajuk.split('·')[1]?.trim() || ''; div.append(sm);
+    const div = document.createElement('div'); div.className = 'lbl-pecah'; div.textContent = namaAras(A); const sm = document.createElement('small'); sm.textContent = A.tajuk.split('·')[1]?.trim() || ''; div.append(sm);
     div.addEventListener('pointerdown', (e) => e.stopPropagation()); div.onclick = (e) => { e.stopPropagation(); if (!PECAH.siap) return; ARAS_PILIH === A ? masuk(A) : pilihPecah(A); };
     const L = new CSS2DObject(div); L.visible = false; g.add(L); PECAH.item.push({ A, g, div, L, siap: false });
   }
@@ -709,7 +728,7 @@ function pilihPecah(A) {
   [...$('aras').children].forEach((b) => b.classList.toggle('aktif', b.dataset.k === A.kod));
   for (const it of PECAH.item) { const on = it.A === A; it.div.classList.toggle('on', on); const dy = on ? PECAH.W * 0.08 : 0; const p0 = it.g.position.clone(), p1 = it.akhir.clone(); p1.y += dy; if (p0.distanceTo(p1) > 0.01) tween(350, (u) => it.g.position.lerpVectors(p0, p1, u)); }
   const it = PECAH.item.find((x) => x.A === A); if (it) { const t = it.akhir.clone(); t.y += PECAH.W * 0.08; terbangKe(t.clone().addScaledVector(PECAH.arah, PECAH.W * 1.75), t, 1.1); }
-  kadAras(A); $('ka-masuk').textContent = 'Masuk ke ' + (A.kod === 'G' ? 'Level G' : A.kod === 'K' ? 'Aras Koko' : 'Aras ' + A.kod);
+  kadAras(A); $('ka-masuk').textContent = 'Masuk ke ' + namaAras(A);
 }
 function tutupPecah(cepat) {
   if (!PECAH.on) return; const ver = ++PECAH.ver; PECAH.on = false; PECAH.siap = false; ARAS_PILIH = null; $('kad-aras').hidden = true; $('b-pecah-tutup').hidden = true; $('aras').classList.remove('pecah');
@@ -727,7 +746,7 @@ function cakap(a, teks, ms = 4200, fikir = false) {
   const bb = a.lab.bb; bb.textContent = teks; bb.classList.toggle('fikir', fikir); bb.classList.add('on'); a.bubbleUntil = performance.now() + ms; Bunyi.bisik();
 }
 let tBual = 0, giliran = 0;
-const PERBUALAN = { LK: [['Haikal', 'Senarai pendaftaran koko saya hantar pada Sofea', 'Sofea', 'Baik, saya padankan dengan markah PAJSK'], ['Izzati', 'Kos uniform pengakap dah saya semak', 'Danial', 'Saya masukkan dalam infografik']], L4: [['Hafiz', 'Irfan dah ubah peraturan bola jaring', 'Rasfan', 'Bagus, Wan anjak kalendar'], ['Naquib', 'Sir, Aras 1 dah siap jadual 4-1-4', 'Akmal', 'Bagus. Aras 2 macam mana?'], ['Harris', 'Saya bawa laporan relief', 'Naquib', 'Letak atas meja, saya catat dalam Komputer Utama'], ['Syahmi', 'Meja hire baru Level G hampir siap', 'Amirul', 'Semua web Aras M hijau hari ini']], L3: [['Farah', 'Relief esok ada tiga kelas kosong', 'Sofia', 'Saya semak siapa free waktu itu'], ['Iman', 'Video panduan relief dah siap', 'Farah', 'Bagus, saya letak dalam app'], ['Harris', 'Jadual minggu depan siap?', 'Sofia', 'Hampir siap Manager, tinggal Jumaat'], ['Sofia', 'Duty pintu pagar cukup orang?', 'Harris', 'Cukup, saya dah sahkan pagi tadi']], L2: [['Azli', 'Tarikh kem anjak ke 13 Mac', 'Syamil', 'Ok, borang daftar saya ubah'], ['Wan', 'Laporan kem saya sync dengan Azli', 'Jinggo', 'Sijil ikut tarikh kem baru'], ['Rasfan', 'Website pengakap dah dikemas kini?', 'Syamil', 'Dah Manager, senarai ahli baru naik'], ['Jinggo', 'Sijil perlu tandatangan siapa?', 'Rasfan', 'Saya semak, lepas tu hantar untuk kelulusan']], L1: [['Irfan', 'Bos nak bola jaring 4-1-4', 'Wan', 'Ok, saya anjak kalendar ke depan'], ['Hakim', 'Lepas latihan, jom kopi dulu!', 'Ubaidah', 'Jom, saya pun penat angkat kon'], ['Gani', 'Senarai ahli rumah dah lengkap?', 'Ketua_Rumah_Merah', 'Rumah Merah dah lengkap, cikgu'], ['Paan', 'Siapa pengadil final bola sepak?', 'Faris', 'Saya letak nama dalam jadual keputusan'], ['Hafiz', 'Laporan harian sebelum 4.30 ya', 'Daniel', 'Baik Manager, jadual dah dikemas kini'], ['Haziq', 'Manual komiti dah siap draf', 'Ketua_Rumah_Biru', 'Nanti saya kongsi dengan ahli Biru']], M: [['Nadia', 'Markah PAJSK koko dah masuk?', 'Syafiq', 'Dah, saya hantar dari Sistem Koko'], ['Tuah', 'Game Sejarah boleh tayang di Glass TV?', 'Danish', 'Boleh, saya letak slot rehat'], ['Amirul', 'Semua web hijau? Laporan sebelum 4.30', 'Rizal', 'Lab Komputer ok, Manager'], ['Liyana', 'Ibu bapa tanya menu esok', 'Mira', 'Menu dah naik di School Meal'], ['Aiman', 'Plat baru masuk pagi ni', 'Hana', 'Saya daftar sekarang']], G: [['Nurul', 'Meja Hanis siap esok?', 'Khairul', 'Boleh, kerusi sampai pagi ni'], ['Syahmi', 'Semua, laporan harian sebelum 4.30 ya', 'Hanis', 'Baik Manager, data guru hampir siap'], ['Irsyad', 'Model luar bangunan dah dikemas kini', 'Arkitek_Zafran', 'Bagus, aras M kita sambung'], ['Zara', 'Bungkusan untuk Aras 1 sampai', 'Aisyah', 'Saya maklumkan Manager Hafiz'], ['Khairul', 'Lampu pantri dah ok', 'Nurul', 'Terima kasih, nampak lebih ceria'], ['Hanis', 'Web baru perlukan logo rasmi', 'Mat_Logo', 'Baik, saya tukar nama pada logo Kokurikulum']] };
+const PERBUALAN = { LS: [['Aina', 'Nadia, foto perlawanan semalam boleh masuk TikTok?', 'Nadia', 'Boleh, saya hantar yang dah disunting'], ['Fikri', 'Templat highlight dah siap, Coach', 'Fathi', 'Bagus, pastikan ikut warna Storm'], ['Iman', 'Slaid idea saya ambil pelan TikTok Aina', 'Aina', 'Ok, saya kongsi jadual posting']], LK: [['Haikal', 'Senarai pendaftaran koko saya hantar pada Sofea', 'Sofea', 'Baik, saya padankan dengan markah PAJSK'], ['Izzati', 'Kos uniform pengakap dah saya semak', 'Danial', 'Saya masukkan dalam infografik']], L4: [['Hafiz', 'Irfan dah ubah peraturan bola jaring', 'Rasfan', 'Bagus, Wan anjak kalendar'], ['Naquib', 'Sir, Aras 1 dah siap jadual 4-1-4', 'Akmal', 'Bagus. Aras 2 macam mana?'], ['Harris', 'Saya bawa laporan relief', 'Naquib', 'Letak atas meja, saya catat dalam Komputer Utama'], ['Syahmi', 'Meja hire baru Level G hampir siap', 'Amirul', 'Semua web Aras M hijau hari ini']], L3: [['Farah', 'Relief esok ada tiga kelas kosong', 'Sofia', 'Saya semak siapa free waktu itu'], ['Iman', 'Video panduan relief dah siap', 'Farah', 'Bagus, saya letak dalam app'], ['Harris', 'Jadual minggu depan siap?', 'Sofia', 'Hampir siap Manager, tinggal Jumaat'], ['Sofia', 'Duty pintu pagar cukup orang?', 'Harris', 'Cukup, saya dah sahkan pagi tadi']], L2: [['Azli', 'Tarikh kem anjak ke 13 Mac', 'Syamil', 'Ok, borang daftar saya ubah'], ['Wan', 'Laporan kem saya sync dengan Azli', 'Jinggo', 'Sijil ikut tarikh kem baru'], ['Rasfan', 'Website pengakap dah dikemas kini?', 'Syamil', 'Dah Manager, senarai ahli baru naik'], ['Jinggo', 'Sijil perlu tandatangan siapa?', 'Rasfan', 'Saya semak, lepas tu hantar untuk kelulusan']], L1: [['Irfan', 'Bos nak bola jaring 4-1-4', 'Wan', 'Ok, saya anjak kalendar ke depan'], ['Hakim', 'Lepas latihan, jom kopi dulu!', 'Ubaidah', 'Jom, saya pun penat angkat kon'], ['Gani', 'Senarai ahli rumah dah lengkap?', 'Ketua_Rumah_Merah', 'Rumah Merah dah lengkap, cikgu'], ['Paan', 'Siapa pengadil final bola sepak?', 'Faris', 'Saya letak nama dalam jadual keputusan'], ['Hafiz', 'Laporan harian sebelum 4.30 ya', 'Daniel', 'Baik Manager, jadual dah dikemas kini'], ['Haziq', 'Manual komiti dah siap draf', 'Ketua_Rumah_Biru', 'Nanti saya kongsi dengan ahli Biru']], M: [['Nadia', 'Markah PAJSK koko dah masuk?', 'Syafiq', 'Dah, saya hantar dari Sistem Koko'], ['Tuah', 'Game Sejarah boleh tayang di Glass TV?', 'Danish', 'Boleh, saya letak slot rehat'], ['Amirul', 'Semua web hijau? Laporan sebelum 4.30', 'Rizal', 'Lab Komputer ok, Manager'], ['Liyana', 'Ibu bapa tanya menu esok', 'Mira', 'Menu dah naik di School Meal'], ['Aiman', 'Plat baru masuk pagi ni', 'Hana', 'Saya daftar sekarang']], G: [['Nurul', 'Meja Hanis siap esok?', 'Khairul', 'Boleh, kerusi sampai pagi ni'], ['Syahmi', 'Semua, laporan harian sebelum 4.30 ya', 'Hanis', 'Baik Manager, data guru hampir siap'], ['Irsyad', 'Model luar bangunan dah dikemas kini', 'Arkitek_Zafran', 'Bagus, aras M kita sambung'], ['Zara', 'Bungkusan untuk Aras 1 sampai', 'Aisyah', 'Saya maklumkan Manager Hafiz'], ['Khairul', 'Lampu pantri dah ok', 'Nurul', 'Terima kasih, nampak lebih ceria'], ['Hanis', 'Web baru perlukan logo rasmi', 'Mat_Logo', 'Baik, saya tukar nama pada logo Kokurikulum']] };
 let tPerlu = 0;
 function lambaiPerlu(now) {
   if (MOD !== 'dalam' || now < tPerlu) return; tPerlu = now + 22000;
@@ -1236,7 +1255,7 @@ function togolMenuAras(paksa) {
   if (!buka) return; tutupChat(); Bunyi.pop();
   const kini = dalam.aras?.A.id;
   $('ma-senarai').innerHTML = ARAS_INFO.map((A, i) => `<button data-id="${A.id}" class="${A.id === kini ? 'kini' : ''}" style="animation-delay:${i * 45}ms"><b>${A.kod}</b><span></span></button>`).join('');
-  [...$('ma-senarai').children].forEach((b) => { const A = ARAS_INFO.find((x) => x.id === b.dataset.id); const sp = b.querySelector('span'); sp.textContent = A.kod === 'G' ? 'Level G' : A.kod === 'K' ? 'Aras Koko' : 'Aras ' + A.kod; const sm = document.createElement('small'); sm.textContent = A.id === kini ? 'Sir di sini' : A.tajuk.split('·')[1]?.trim() || ''; sp.append(sm); b.onclick = () => { Bunyi.klik(); if (A.id === kini) return togolMenuAras(false); togolMenuAras(false); naikLif(A); }; });
+  [...$('ma-senarai').children].forEach((b) => { const A = ARAS_INFO.find((x) => x.id === b.dataset.id); const sp = b.querySelector('span'); sp.textContent = namaAras(A); const sm = document.createElement('small'); sm.textContent = A.id === kini ? 'Sir di sini' : A.tajuk.split('·')[1]?.trim() || ''; sp.append(sm); b.onclick = () => { Bunyi.klik(); if (A.id === kini) return togolMenuAras(false); togolMenuAras(false); naikLif(A); }; });
 }
 addEventListener('pointerdown', (e) => { const m = $('menu-aras'); if (!m.hidden && !m.contains(e.target) && !e.target.closest?.('[data-k="__aras"]')) togolMenuAras(false); }, true);
 function kameraDalam(A) {

@@ -1,0 +1,183 @@
+[
+ {
+  "kind": "zone",
+  "text": "Tandas",
+  "pos": [
+   -2.375,
+   0.05,
+   5.3
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Bilik Taktik Storm",
+  "pos": [
+   6.4,
+   0.05,
+   4.9
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Dinding Logo Storm Academy",
+  "pos": [
+   19.0,
+   0.05,
+   1.9
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Aina",
+  "rank": null,
+  "task": "Pelan kandungan TikTok sebulan",
+  "pos": [
+   11.22,
+   1.62,
+   8.35
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Nadia",
+  "rank": null,
+  "task": "Foto perlawanan & suntingan",
+  "pos": [
+   11.22,
+   1.62,
+   10.85
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Fikri",
+  "rank": null,
+  "task": "Templat video highlight",
+  "pos": [
+   12.78,
+   1.62,
+   8.35
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Iman",
+  "rank": null,
+  "task": "Slaid pembentangan idea",
+  "pos": [
+   12.78,
+   1.62,
+   10.85
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Pod Storm Media",
+  "pos": [
+   12.0,
+   0.05,
+   12.0
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Skrin Pelan TikTok",
+  "pos": [
+   18.7,
+   0.05,
+   7.9
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Skrin Templat Highlight",
+  "pos": [
+   6.4,
+   0.05,
+   10.2
+  ]
+ },
+ {
+  "kind": "person",
+  "text": "Fathi",
+  "rank": "Coach",
+  "task": null,
+  "pos": [
+   27.5,
+   1.62,
+   3.25
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Bilik Coach Fathi",
+  "pos": [
+   27.5,
+   0.05,
+   7.8
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Studio Slaid & Foto",
+  "pos": [
+   27.5,
+   0.05,
+   15.0
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Bilik Kit & Foto",
+  "pos": [
+   -3.8,
+   0.05,
+   15.25
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Padang Latihan Mini",
+  "pos": [
+   -2.5,
+   0.05,
+   24.4
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Pantri Storm",
+  "pos": [
+   6.9,
+   0.05,
+   24.4
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Bilik Trofi Storm",
+  "pos": [
+   13.25,
+   0.05,
+   24.4
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Laman Storm",
+  "pos": [
+   15.8,
+   0.05,
+   30.0
+  ]
+ },
+ {
+  "kind": "zone",
+  "text": "Lif & tangga",
+  "pos": [
+   25.75,
+   0.05,
+   23.55
+  ]
+ }
+]
